@@ -1,0 +1,73 @@
+<div align="center">
+    <table style="align:center" border="" cellspacing="0" cellpadding="0">
+        <tbody>
+            <tr>
+                <td width="402" valign="top">
+                    <p>
+                        Univerzitet u Sarajevu
+                    </p>
+                </td>
+                <td width="402" valign="top">
+                    <p>
+                        Predmet: Softverski inženjering
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="402" valign="top">
+                    <p>
+                        Elektrotehnički fakultet
+                    </p>
+                </td>
+                <td width="402" valign="top">
+                    <p>
+                        Tim: 5
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="402" valign="top">
+                    <p>
+                        Odsjek: Računarstvo i informatika
+                    </p>
+                </td>
+                <td width="402" valign="top">
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<p align="center">
+    Tema projekta: <strong>Fakultetska blagajna</strong>
+</p>
+<p align="center">
+    <strong><u>Članovi tima</u></strong>
+</p>
+<p align="center">
+    Džafić Faris
+</p>
+<p align="center">
+    Hasović Aida
+</p>
+<p align="center">
+    Dautbegović Amra
+</p>
+<p align="center">
+    Jarebica Azra
+</p>
+<p align="center">
+    Hurem Dino
+</p>
+<p align="center">
+    Grošić Sabina
+</p>
+<p align="center">
+    Garaplija Amer
+</p>
+<p>
+    Sva dokumentacija se nalazi na linkovima ipod:
+</p>
+<p>
+    Tema 1: <a target="_blank" href="https://github.com/fdzafic/SI2014Tim5/wiki/Intervju-sa-naručiocem-softvera"> Intervju sa naručiocem sistema </a>
+</p>
+<p> Tema 2: <a target="_blank" href="https://onedrive.live.com/redir?resid=A8C1E295532B2498!28657&authkey=!AG2MblGnbQxbD7I&ithint=file%2cpdf">Poslovna ponuda</p>
