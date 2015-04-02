@@ -70,4 +70,4 @@
 <p>
     Tema 1: <a target="_blank" href="https://github.com/fdzafic/SI2014Tim5/wiki/Intervju-sa-naručiocem-softvera"> Intervju sa naručiocem sistema </a>
 </p>
-<p> Tema 2: <a target="_blank" href="https://onedrive.live.com/redir?resid=A8C1E295532B2498!28657&authkey=!AG2MblGnbQxbD7I&ithint=file%2cpdf">Poslovna ponuda</p>
+<p> Tema 2: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Ponuda-Fakultet-blagajna.pdf">Poslovna ponuda</p>
