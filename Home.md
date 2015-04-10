@@ -71,3 +71,4 @@
     Tema 1: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/wiki/Intervju-sa-naru%C4%8Diocem-softvera"> Intervju sa naručiocem sistema </a>
 </p>
 <p> Tema 2: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Ponuda-Fakultet-blagajna.pdf">Poslovna ponuda</p>
+<p> Tema 3: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/SRS_V1.pdf">SRS</p>
