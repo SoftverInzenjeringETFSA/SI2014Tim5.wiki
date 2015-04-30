@@ -71,4 +71,6 @@
     Tema 1: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/wiki/Intervju-sa-naru%C4%8Diocem-softvera"> Intervju sa naručiocem sistema </a>
 </p>
 <p> Tema 2: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/Ponuda-Fakultet-blagajna.pdf">Poslovna ponuda</p>
-<p> Tema 3: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/SRS_V1.pdf">SRS</p>
+<p> Tema 3: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/SRS_V2.pdf">SRS</p>
+<p> Tema 4: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/Dizajn%20korisni%C4%8Dkog%20interfejsa_V1.pdf">Dizajn korisničkog interfejsa</p>
+<p> Tema 5: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/Dizajn%20sistema_V1.pdf">Dizajn sistema</p>
