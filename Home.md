@@ -74,3 +74,4 @@
 <p> Tema 3: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/SRS_V2.pdf">SRS</p>
 <p> Tema 4: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/Dizajn%20korisni%C4%8Dkog%20interfejsa_V1.pdf">Dizajn korisničkog interfejsa</p>
 <p> Tema 5: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/Dizajn%20sistema_V1.pdf">Dizajn sistema</p>
+<p> Tema 5: <a target="_blank" href="https://github.com/SoftverInzenjeringETFSA/SI2014Tim5/blob/master/Doumentacija/Upustvo%20za%20uspostavu%20radnog%20okru%C5%BEenja_V1.pdf">Upustvo za upostavu radnog okruženja</p>
